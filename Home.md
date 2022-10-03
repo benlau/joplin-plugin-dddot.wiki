@@ -8,5 +8,6 @@ Format test:
 [folder-test](folder-test)
 
 ```mermaid
+graph LR
 A --> B
 ```
